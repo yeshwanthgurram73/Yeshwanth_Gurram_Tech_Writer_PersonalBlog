@@ -9,9 +9,9 @@
  */
 module.exports = {
   siteMetadata: {
-    title: `Gatsby Default Starter`,
-    description: `Kick off your next, great Gatsby project with this default starter. This barebones starter ships with the main Gatsby configuration files you might need.`,
-    author: `@gatsbyjs`,
+    title: `Yeshwanth Gurram`,
+    description: `Personal blog and technical writing by Yeshwanth Gurram.`,
+    author: `Yeshwanth Gurram`,
     siteUrl: `https://gatsbystarterdefaultsource.gatsbyjs.io/`,
   },
   plugins: [
@@ -28,8 +28,8 @@ module.exports = {
     {
       resolve: `gatsby-plugin-manifest`,
       options: {
-        name: `gatsby-starter-default`,
-        short_name: `starter`,
+        name: `Yeshwanth Gurram Personal Blog`,
+        short_name: `Yeshwanth Gurram`,
         start_url: `/`,
         background_color: `#663399`,
         // This will impact how browsers show your PWA/website
